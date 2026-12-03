@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasında web verilerinin aktarılmasını sağlayan iletişim protokolüdür.",
+    "ornek": "Bir web sayfasını açtığımda tarayıcım sunucuya HTTP isteği gönderir."
+  },
+  {
+    "id": 2,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "İnternetteki bir kaynağın adresini belirtir. Şema, alan adı ve yol gibi bölümlerden oluşabilir.",
+    "ornek": "https://ornek.com/iletisim bir web sayfasının URL adresidir."
+  },
+  {
+    "id": 3,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden dağıtık versiyon kontrol sistemidir.",
+    "ornek": "Projemde yaptığım değişiklikleri takip etmek için Git kullanırım."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Hazırlık alanına alınan değişikliklerin Git deposuna kaydedilmesidir.",
+    "ornek": "Yeni bir özellik eklediğimde git add ve git commit komutlarıyla kaydederim."
+  },
+  {
+    "id": 5,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriğin anlamını belirten HTML etiketleri kullanarak sayfanın yapısını oluşturmaktır.",
+    "ornek": "Sayfanın üst bölümünü belirtmek için header, ana içeriğini belirtmek için main kullanırım."
+  },
+  {
+    "id": 6,
+    "terim": "CSS Seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "CSS kurallarının hangi HTML öğelerine uygulanacağını belirleyen ifadedir.",
+    "ornek": ".kart seçicisi class değeri kart olan öğelere stil uygular."
+  },
+  {
+    "id": 7,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML belgesini JavaScript ile erişilebilen ve değiştirilebilen bir nesne ağacı olarak temsil eder.",
+    "ornek": "querySelector ile sayfadaki bir başlığı seçip textContent ile yazısını değiştirebilirim."
+  },
+  {
+    "id": 8,
+    "terim": "Olay Dinleyicisi",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Bir öğede gerçekleşen tıklama gibi olaylara karşı belirli bir fonksiyonun çalışmasını sağlar.",
+    "ornek": "addEventListener ile butona tıklandığında sayacı artıran bir fonksiyon çalıştırabilirim."
+  },
+  {
+    "id": 9,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer yapısında metin olarak saklamak ve aktarmak için kullanılan veri biçimidir.",
+    "ornek": "Bir öğrencinin adını ve numarasını JSON içinde saklayabilirim."
+  },
+  {
+    "id": 10,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Asenkron bir işlemin gelecekte oluşacak sonucunu temsil eder. Bekliyor, başarılı veya başarısız durumunda olabilir.",
+    "ornek": "Bir API isteği gönderdiğimde dönen Promise sonucunu then ve catch ile işleyebilirim."
+  },
+  {
+    "id": 11,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile HTTP istekleri göndermeyi ve sunucudan veri almayı sağlayan arayüzdür.",
+    "ornek": "fetch('/api/projeler') ile sunucudan proje verilerini isteyebilirim."
+  },
+  {
+    "id": 12,
+    "terim": "Frontend Framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzü geliştirmeyi düzenleyen ve veri değiştiğinde ekranın güncellenmesini sağlayan yapıdır.",
+    "ornek": "React, Vue ve Angular frontend geliştirmede kullanılan araçlardır."
+  },
+  {
+    "id": 13,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi görünümü, verisi ve davranışı olan, tekrar kullanılabilen arayüz parçasıdır.",
+    "ornek": "Bir proje kartını bileşen olarak oluşturup sayfada birden fazla kez kullanabilirim."
+  },
+  {
+    "id": 14,
+    "terim": "Props",
+    "ingilizce": "Properties",
+    "hafta": 9,
+    "tanim": "Üst bileşenden alt bileşene aktarılan özellik ve değerlerdir. Alt bileşen bu değerleri okur.",
+    "ornek": "Proje kartına props ile proje adı ve açıklaması gönderebilirim."
+  },
+  {
+    "id": 15,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Bir bileşenin sahip olduğu ve zamanla değişebilen veridir. Durum değişince bileşen yeniden çizilir.",
+    "ornek": "Bir beğeni sayısını state içinde tutup kullanıcı tıkladığında artırabilirim."
+  }
+]
