@@ -118,5 +118,13 @@
     "hafta": 9,
     "tanim": "Bir bileşenin sahip olduğu ve zamanla değişebilen veridir. Durum değişince bileşen yeniden çizilir.",
     "ornek": "Bir beğeni sayısını state içinde tutup kullanıcı tıkladığında artırabilirim."
+  },
+  {
+    "id": 16,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "",
+    "ornek": ""
   }
 ]
