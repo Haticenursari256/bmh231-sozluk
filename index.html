@@ -19,7 +19,6 @@
     <nav class="arac-cubugu" aria-label="Kavram arama ve hafta seçimi">
         <label for="arama">Kavram ara:</label>
         <input type="search" id="arama" placeholder="Kavram ara...">
-
         <button type="button">Tümü</button>
         <button type="button">Hafta 3</button>
         <button type="button">Hafta 4</button>
@@ -50,6 +49,22 @@
         </article>
 
         <article class="kart">
+            <h2>Git <span class="ingilizce">Git</span></h2>
+            <p class="etiket">Hafta 4</p>
+            <p>Dosyalardaki değişiklikleri zaman içinde kaydeden dağıtık versiyon kontrol sistemidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Projemde yaptığım değişiklikleri takip etmek için Git kullanırım.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Commit <span class="ingilizce">Commit</span></h2>
+            <p class="etiket">Hafta 4</p>
+            <p>Hazırlık alanına alınan değişikliklerin Git deposuna kaydedilmesidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Yeni bir özellik eklediğimde git add ve git commit komutlarıyla
+                kaydederim.</p>
+        </article>
+
+        <article class="kart">
             <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
             <p class="etiket">Hafta 5</p>
             <p>İçeriğin anlamını belirten HTML etiketleri kullanarak sayfanın yapısını oluşturmaktır.</p>
@@ -65,11 +80,83 @@
         </article>
 
         <article class="kart">
-            <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+            <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
+            <p class="etiket">Hafta 6</p>
+            <p>HTML belgesini JavaScript ile erişilebilen ve değiştirilebilen bir nesne ağacı olarak temsil eder.</p>
+            <p class="ornek"><strong>Örnek:</strong> querySelector ile sayfadaki bir başlığı seçip textContent ile
+                yazısını değiştirebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Olay Dinleyicisi <span class="ingilizce">Event Listener</span></h2>
+            <p class="etiket">Hafta 6</p>
+            <p>Bir öğede gerçekleşen tıklama gibi olaylara karşı belirli bir fonksiyonun çalışmasını sağlar.</p>
+            <p class="ornek"><strong>Örnek:</strong> addEventListener ile butona tıklandığında sayacı artıran bir
+                fonksiyon çalıştırabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
+            <p class="etiket">Hafta 7</p>
+            <p>Verileri anahtar-değer yapısında metin olarak saklamak ve aktarmak için kullanılan veri biçimidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir öğrencinin adını ve numarasını JSON içinde saklayabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Promise <span class="ingilizce">Promise</span></h2>
+            <p class="etiket">Hafta 7</p>
+            <p>Asenkron bir işlemin gelecekte oluşacak sonucunu temsil eder. Bekliyor, başarılı veya başarısız durumunda
+                olabilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir API isteği gönderdiğimde dönen Promise sonucunu then ve catch
+                ile işleyebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Fetch API <span class="ingilizce">Fetch API</span></h2>
+            <p class="etiket">Hafta 7</p>
+            <p>JavaScript ile HTTP istekleri göndermeyi ve sunucudan veri almayı sağlayan arayüzdür.</p>
+            <p class="ornek"><strong>Örnek:</strong> fetch('/api/projeler') ile sunucudan proje verilerini
+                isteyebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Frontend Framework <span class="ingilizce">Frontend Framework</span></h2>
+            <p class="etiket">Hafta 9</p>
+            <p>Kullanıcı arayüzü geliştirmeyi düzenleyen ve veri değiştiğinde ekranın güncellenmesini sağlayan yapıdır.
+            </p>
+            <p class="ornek"><strong>Örnek:</strong> React, Vue ve Angular frontend geliştirmede kullanılan araçlardır.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Bileşen <span class="ingilizce">Component</span></h2>
+            <p class="etiket">Hafta 9</p>
+            <p>Kendi görünümü, verisi ve davranışı olan, tekrar kullanılabilen arayüz parçasıdır.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir proje kartını bileşen olarak oluşturup sayfada birden fazla kez
+                kullanabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Props <span class="ingilizce">Properties</span></h2>
+            <p class="etiket">Hafta 9</p>
+            <p>Üst bileşenden alt bileşene aktarılan özellik ve değerlerdir. Alt bileşen bu değerleri okur.</p>
+            <p class="ornek"><strong>Örnek:</strong> Proje kartına props ile proje adı ve açıklaması gönderebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Durum <span class="ingilizce">State</span></h2>
+            <p class="etiket">Hafta 9</p>
+            <p>Bir bileşenin sahip olduğu ve zamanla değişebilen veridir. Durum değişince bileşen yeniden çizilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir beğeni sayısını state içinde tutup kullanıcı tıkladığında
+                artırabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Render <span class="ingilizce">Rendering</span></h2>
             <p class="etiket">Hafta 10</p>
-            <p>HTML sayfasının sunucu tarafında oluşturulup hazır şekilde tarayıcıya gönderilmesi yöntemidir.</p>
-            <p class="ornek"><strong>Örnek:</strong> Bir haber sayfasının HTML içeriği sunucuda oluşturularak tarayıcıya
-                gönderilebilir.</p>
+            <p>Veri ve şablonun birleştirilerek kullanıcının görebileceği HTML çıktısına dönüştürülmesidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Sunucu, öğrenci bilgilerini HTML şablonuyla birleştirerek sayfayı
+                oluşturabilir.</p>
         </article>
 
         <article class="kart">
@@ -78,6 +165,158 @@
             <p>HTML içeriğinin büyük bölümünün JavaScript kullanılarak tarayıcı tarafında oluşturulması yöntemidir.</p>
             <p class="ornek"><strong>Örnek:</strong> Bir web uygulamasında JavaScript verileri alıp sayfanın içeriğini
                 tarayıcıda oluşturabilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>HTML sayfasının sunucu tarafında oluşturulup hazır şekilde tarayıcıya gönderilmesi yöntemidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir haber sayfasının HTML içeriği sunucuda oluşturularak tarayıcıya
+                gönderilebilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>SSG <span class="ingilizce">Static Site Generation</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Web sayfalarının derleme aşamasında önceden oluşturulup statik dosyalar olarak sunulması yöntemidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir kişisel tanıtım sitesinin sayfaları derleme sırasında
+                hazırlanabilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Hydration <span class="ingilizce">Hydration</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Sunucuda oluşturulan HTML sayfasına tarayıcıda JavaScript ile etkileşim özelliklerinin eklenmesidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> SSR ile gelen bir sayfadaki butonun JavaScript ile tıklanabilir
+                hâle gelmesi hydration işlemidir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>ISR <span class="ingilizce">Incremental Static Regeneration</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Statik olarak oluşturulan sayfaların belirli aralıklarla veya gerektiğinde yeniden oluşturulmasını
+                sağlayan yöntemdir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir ürün sayfası belirlenen süre sonunda yeniden oluşturularak
+                güncel bilgiler gösterebilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Meta-Framework <span class="ingilizce">Meta-Framework</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Bir frontend kütüphanesi veya framework üzerine yönlendirme, sunucu tarafında render ve sayfa oluşturma
+                gibi özellikler ekleyen üst düzey yapıdır.</p>
+            <p class="ornek"><strong>Örnek:</strong> Next.js, React üzerine ek özellikler sağlayan bir meta-framework
+                örneğidir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Dosya Tabanlı Yönlendirme <span class="ingilizce">File-Based Routing</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Web adreslerinin klasör ve dosya yapısına göre otomatik olarak belirlenmesidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Next.js içinde app/hakkinda/page dosyası /hakkinda adresini
+                oluşturabilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>API Route <span class="ingilizce">API Route</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Bir web uygulamasında belirli bir URL üzerinden veri alışverişi veya sunucu işlemleri yapılmasını
+                sağlayan uç noktadır.</p>
+            <p class="ornek"><strong>Örnek:</strong> /api/projeler adresi GET isteğine karşılık proje verilerini JSON
+                olarak döndürebilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Next.js <span class="ingilizce">Next.js</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>React üzerine kurulu; SSR, SSG ve dosya tabanlı yönlendirme gibi özellikler sunan bir meta-framework'tür.
+            </p>
+            <p class="ornek"><strong>Örnek:</strong> Next.js ile sunucu tarafında oluşturulan sayfalar içeren bir web
+                sitesi geliştirebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Nuxt <span class="ingilizce">Nuxt</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Vue.js üzerine kurulu; sunucu tarafında render ve statik site oluşturma gibi özellikler sunan bir
+                meta-framework'tür.</p>
+            <p class="ornek"><strong>Örnek:</strong> Nuxt kullanarak Vue tabanlı bir web uygulaması geliştirebilirim.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Backend <span class="ingilizce">Backend</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Sunucu tarafında çalışan; istekleri işleyen, veritabanıyla iletişim kuran ve istemciye yanıt üreten
+                uygulama bölümüdür.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir kullanıcı giriş yaptığında backend bilgileri kontrol ederek
+                uygun yanıtı döndürebilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Routing <span class="ingilizce">Routing</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Gelen HTTP isteğinin adresine ve yöntemine göre hangi fonksiyonun çalışacağını belirleyen yapıdır.</p>
+            <p class="ornek"><strong>Örnek:</strong> /projeler adresine gelen GET isteğini ilgili fonksiyona
+                yönlendirebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Middleware <span class="ingilizce">Middleware</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>İstek ile asıl işlem arasında çalışan, ortak kontrolleri ve işlemleri gerçekleştiren ara yazılım
+                yapısıdır.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir middleware ile gelen isteği kaydedebilir veya oturum kontrolü
+                yapabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Controller <span class="ingilizce">Controller</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Gelen isteği karşılayan, gerekli işlemleri başlatan ve uygun yanıtı belirleyen MVC bileşenidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Öğrenci listesini göstermek için controller üzerinden modelden
+                verileri alabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Model <span class="ingilizce">Model</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Uygulamanın verilerini ve bu verilerle ilgili iş kurallarını temsil eden MVC bileşenidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Öğrenci modelinde öğrencinin adı, numarası ve e-posta bilgilerini
+                tutabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>ORM <span class="ingilizce">Object-Relational Mapping</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Veritabanı tablolarını programlama dilindeki nesnelerle eşleştiren tekniktir.</p>
+            <p class="ornek"><strong>Örnek:</strong> ORM kullanarak SQL sorgusunu doğrudan yazmadan öğrenci kayıtlarını
+                listeleyebilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>MVC <span class="ingilizce">Model-View-Controller</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Uygulamayı Model, View ve Controller olmak üzere üç temel bölüme ayıran mimari desendir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir web uygulamasında verileri Model, ekranı View ve istekleri
+                Controller yönetir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>BaaS <span class="ingilizce">Backend as a Service</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Kimlik doğrulama, veritabanı ve dosya depolama gibi backend hizmetlerini hazır olarak sunan yaklaşımdır.
+            </p>
+            <p class="ornek"><strong>Örnek:</strong> Firebase kullanarak uygulamam için hazır kimlik doğrulama
+                hizmetinden yararlanabilirim.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Şablon Motoru <span class="ingilizce">Template Engine</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>Veriler ile HTML şablonlarını birleştirerek dinamik web sayfaları oluşturan araçtır.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir şablon motoruyla veritabanından gelen öğrenci adını HTML
+                sayfasında gösterebilirim.</p>
         </article>
 
     </main>
