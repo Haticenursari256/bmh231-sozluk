@@ -1,14 +1,26 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
-    background-color: #f5f1eb;
-    color: #333;
+    background-color: #F5EDE4;
+    color: #4A3028;
     line-height: 1.6;
 }
 
 header {
     text-align: center;
-    padding: 20px;
+    padding: 30px 20px;
+    background-color: #642D3D;
+    color: #FFFFFF;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-top: 0;
 }
 
 .arac-cubugu {
@@ -18,22 +30,35 @@ header {
     gap: 10px;
     margin-bottom: 25px;
     padding: 15px;
-    background-color: white;
-    border-radius: 8px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
 }
 
 .arac-cubugu input {
-    padding: 8px;
+    padding: 10px;
     flex: 1;
     min-width: 180px;
+    border: 1px solid #A87965;
+    border-radius: 6px;
 }
 
 .arac-cubugu button {
-    padding: 8px 12px;
-    border: 1px solid #cbb69c;
-    border-radius: 5px;
-    background-color: #e8d8c3;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #642D3D;
+    color: #FFFFFF;
     cursor: pointer;
+}
+
+.arac-cubugu button:hover {
+    background-color: #4A3028;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #A87965;
+    outline-offset: 3px;
 }
 
 .kart-listesi {
@@ -43,14 +68,15 @@ header {
 }
 
 .kart {
-    padding: 16px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    background-color: white;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    padding: 18px;
+    border: 1px solid #E0CFC2;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 8px rgba(74, 48, 40, 0.10);
 }
 
 .kart h2 {
+    color: #642D3D;
     font-size: 20px;
 }
 
@@ -58,25 +84,30 @@ header {
     display: block;
     font-size: 14px;
     font-weight: normal;
-    color: #666;
+    color: #8A6658;
 }
 
 .etiket {
     display: inline-block;
     padding: 5px 10px;
-    background-color: #e8d8c3;
+    background-color: #E8D8CE;
+    color: #642D3D;
     border-radius: 5px;
+    font-weight: bold;
 }
 
 .ornek {
-    border-top: 1px solid #eee;
+    border-top: 1px solid #E8D8CE;
     padding-top: 10px;
 }
 
 footer {
     text-align: center;
     margin-top: 30px;
-    padding: 15px;
+    padding: 20px;
+    background-color: #4A3028;
+    color: #FFFFFF;
+    border-radius: 10px;
 }
 
 @media (max-width: 400px) {
