@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="tr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMH231 Kavram Sözlüğü</title>
+    <title>BMH231 Kavram Sözlüğü - Hatice Nur Sarı</title>
     <link rel="stylesheet" href="stil.css">
 </head>
+
 <body>
 
     <header>
@@ -14,8 +16,70 @@
         <p>Hatice Nur Sarı</p>
     </header>
 
-    <main>
-        <!-- Kartlarını buraya ekleyeceksin -->
+    <nav class="arac-cubugu" aria-label="Kavram arama ve hafta seçimi">
+        <label for="arama">Kavram ara:</label>
+        <input type="search" id="arama" placeholder="Kavram ara...">
+
+        <button type="button">Tümü</button>
+        <button type="button">Hafta 3</button>
+        <button type="button">Hafta 4</button>
+        <button type="button">Hafta 5</button>
+        <button type="button">Hafta 6</button>
+        <button type="button">Hafta 7</button>
+        <button type="button">Hafta 8</button>
+        <button type="button">Hafta 9</button>
+        <button type="button">Hafta 10</button>
+        <button type="button">Hafta 11</button>
+    </nav>
+
+    <main class="kart-listesi">
+
+        <article class="kart">
+            <h2>HTTP <span class="ingilizce">Hypertext Transfer Protocol</span></h2>
+            <p class="etiket">Hafta 3</p>
+            <p>Tarayıcı ile sunucu arasında web verilerinin aktarılmasını sağlayan iletişim protokolüdür.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir web sayfasını açtığımda tarayıcım sunucuya HTTP isteği
+                gönderir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>URL <span class="ingilizce">Uniform Resource Locator</span></h2>
+            <p class="etiket">Hafta 3</p>
+            <p>İnternetteki bir kaynağın adresini belirtir. Şema, alan adı ve yol gibi bölümlerden oluşabilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> https://ornek.com/iletisim bir web sayfasının URL adresidir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
+            <p class="etiket">Hafta 5</p>
+            <p>İçeriğin anlamını belirten HTML etiketleri kullanarak sayfanın yapısını oluşturmaktır.</p>
+            <p class="ornek"><strong>Örnek:</strong> Sayfanın üst bölümünü belirtmek için header, ana içeriğini
+                belirtmek için main kullanırım.</p>
+        </article>
+
+        <article class="kart">
+            <h2>CSS Seçici <span class="ingilizce">CSS Selector</span></h2>
+            <p class="etiket">Hafta 5</p>
+            <p>CSS kurallarının hangi HTML öğelerine uygulanacağını belirleyen ifadedir.</p>
+            <p class="ornek"><strong>Örnek:</strong> .kart seçicisi class değeri kart olan öğelere stil uygular.</p>
+        </article>
+
+        <article class="kart">
+            <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>HTML sayfasının sunucu tarafında oluşturulup hazır şekilde tarayıcıya gönderilmesi yöntemidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir haber sayfasının HTML içeriği sunucuda oluşturularak tarayıcıya
+                gönderilebilir.</p>
+        </article>
+
+        <article class="kart">
+            <h2>CSR <span class="ingilizce">Client-Side Rendering</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>HTML içeriğinin büyük bölümünün JavaScript kullanılarak tarayıcı tarafında oluşturulması yöntemidir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir web uygulamasında JavaScript verileri alıp sayfanın içeriğini
+                tarayıcıda oluşturabilir.</p>
+        </article>
+
     </main>
 
     <footer>
@@ -23,4 +87,5 @@
     </footer>
 
 </body>
+
 </html>

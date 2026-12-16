@@ -3,6 +3,7 @@ body {
     margin: 20px;
     background-color: #f5f1eb;
     color: #333;
+    line-height: 1.6;
 }
 
 header {
@@ -10,7 +11,32 @@ header {
     padding: 20px;
 }
 
-main {
+.arac-cubugu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.arac-cubugu input {
+    padding: 8px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.arac-cubugu button {
+    padding: 8px 12px;
+    border: 1px solid #cbb69c;
+    border-radius: 5px;
+    background-color: #e8d8c3;
+    cursor: pointer;
+}
+
+.kart-listesi {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
@@ -21,6 +47,18 @@ main {
     border: 1px solid #ddd;
     border-radius: 8px;
     background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.kart h2 {
+    font-size: 20px;
+}
+
+.ingilizce {
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+    color: #666;
 }
 
 .etiket {
@@ -30,8 +68,23 @@ main {
     border-radius: 5px;
 }
 
+.ornek {
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
 footer {
     text-align: center;
     margin-top: 30px;
     padding: 15px;
+}
+
+@media (max-width: 400px) {
+    body {
+        margin: 10px;
+    }
+
+    .kart-listesi {
+        grid-template-columns: 1fr;
+    }
 }
