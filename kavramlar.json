@@ -121,10 +121,162 @@
   },
   {
     "id": 16,
+    "terim": "Render",
+    "ingilizce": "Rendering",
+    "hafta": 10,
+    "tanim": "Veri ve şablonun birleştirilerek kullanıcının görebileceği HTML çıktısına dönüştürülmesidir.",
+    "ornek": "Sunucu, öğrenci bilgilerini HTML şablonuyla birleştirerek sayfayı oluşturabilir."
+  },
+  {
+    "id": 17,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "HTML içeriğinin büyük bölümünün JavaScript kullanılarak tarayıcı tarafında oluşturulması yöntemidir.",
+    "ornek": "Bir web uygulamasında JavaScript verileri alıp sayfanın içeriğini tarayıcıda oluşturabilir."
+  },
+  {
+    "id": 18,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "HTML sayfasının sunucu tarafında oluşturulup hazır şekilde tarayıcıya gönderilmesi yöntemidir.",
+    "ornek": "Bir haber sayfasının HTML içeriği sunucuda oluşturularak tarayıcıya gönderilebilir."
+  },
+  {
+    "id": 19,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Web sayfalarının derleme aşamasında önceden oluşturulup statik dosyalar olarak sunulması yöntemidir.",
+    "ornek": "Bir kişisel tanıtım sitesinin sayfaları derleme sırasında hazırlanabilir."
+  },
+  {
+    "id": 20,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucuda oluşturulan HTML sayfasına tarayıcıda JavaScript ile etkileşim özelliklerinin eklenmesidir.",
+    "ornek": "SSR ile gelen bir sayfadaki butonun JavaScript ile tıklanabilir hâle gelmesi hydration işlemidir."
+  },
+  {
+    "id": 21,
+    "terim": "ISR",
+    "ingilizce": "Incremental Static Regeneration",
+    "hafta": 10,
+    "tanim": "Statik olarak oluşturulan sayfaların belirli aralıklarla veya gerektiğinde yeniden oluşturulmasını sağlayan yöntemdir.",
+    "ornek": "Bir ürün sayfası belirlenen süre sonunda yeniden oluşturularak güncel bilgiler gösterebilir."
+  },
+  {
+    "id": 22,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Bir frontend kütüphanesi veya framework üzerine yönlendirme, sunucu tarafında render ve sayfa oluşturma gibi özellikler ekleyen üst düzey yapıdır.",
+    "ornek": "Next.js, React üzerine ek özellikler sağlayan bir meta-framework örneğidir."
+  },
+  {
+    "id": 23,
+    "terim": "Dosya Tabanlı Yönlendirme",
+    "ingilizce": "File-Based Routing",
+    "hafta": 10,
+    "tanim": "Web adreslerinin klasör ve dosya yapısına göre otomatik olarak belirlenmesidir.",
+    "ornek": "Next.js içinde app/hakkinda/page dosyası /hakkinda adresini oluşturabilir."
+  },
+  {
+    "id": 24,
+    "terim": "API Route",
+    "ingilizce": "API Route",
+    "hafta": 10,
+    "tanim": "Bir web uygulamasında belirli bir URL üzerinden veri alışverişi veya sunucu işlemleri yapılmasını sağlayan uç noktadır.",
+    "ornek": "/api/projeler adresi GET isteğine karşılık proje verilerini JSON olarak döndürebilir."
+  },
+  {
+    "id": 25,
+    "terim": "Next.js",
+    "ingilizce": "Next.js",
+    "hafta": 10,
+    "tanim": "React üzerine kurulu; SSR, SSG ve dosya tabanlı yönlendirme gibi özellikler sunan bir meta-framework'tür.",
+    "ornek": "Next.js ile sunucu tarafında oluşturulan sayfalar içeren bir web sitesi geliştirebilirim."
+  },
+  {
+    "id": 26,
+    "terim": "Nuxt",
+    "ingilizce": "Nuxt",
+    "hafta": 10,
+    "tanim": "Vue.js üzerine kurulu; sunucu tarafında render ve statik site oluşturma gibi özellikler sunan bir meta-framework'tür.",
+    "ornek": "Nuxt kullanarak Vue tabanlı bir web uygulaması geliştirebilirim."
+  },
+  {
+    "id": 27,
     "terim": "Backend",
     "ingilizce": "Backend",
     "hafta": 11,
-    "tanim": "",
-    "ornek": ""
+    "tanim": "Sunucu tarafında çalışan; istekleri işleyen, veritabanıyla iletişim kuran ve istemciye yanıt üreten uygulama bölümüdür.",
+    "ornek": "Bir kullanıcı giriş yaptığında backend bilgileri kontrol ederek uygun yanıtı döndürebilir."
+  },
+  {
+    "id": 28,
+    "terim": "Routing",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Gelen HTTP isteğinin adresine ve yöntemine göre hangi fonksiyonun çalışacağını belirleyen yapıdır.",
+    "ornek": "/projeler adresine gelen GET isteğini ilgili fonksiyona yönlendirebilirim."
+  },
+  {
+    "id": 29,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek ile asıl işlem arasında çalışan, ortak kontrolleri ve işlemleri gerçekleştiren ara yazılım yapısıdır.",
+    "ornek": "Bir middleware ile gelen isteği kaydedebilir veya oturum kontrolü yapabilirim."
+  },
+  {
+    "id": 30,
+    "terim": "Controller",
+    "ingilizce": "Controller",
+    "hafta": 11,
+    "tanim": "Gelen isteği karşılayan, gerekli işlemleri başlatan ve uygun yanıtı belirleyen MVC bileşenidir.",
+    "ornek": "Öğrenci listesini göstermek için controller üzerinden modelden verileri alabilirim."
+  },
+  {
+    "id": 31,
+    "terim": "Model",
+    "ingilizce": "Model",
+    "hafta": 11,
+    "tanim": "Uygulamanın verilerini ve bu verilerle ilgili iş kurallarını temsil eden MVC bileşenidir.",
+    "ornek": "Öğrenci modelinde öğrencinin adı, numarası ve e-posta bilgilerini tutabilirim."
+  },
+  {
+    "id": 32,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını programlama dilindeki nesnelerle eşleştiren tekniktir.",
+    "ornek": "ORM kullanarak SQL sorgusunu doğrudan yazmadan öğrenci kayıtlarını listeleyebilirim."
+  },
+  {
+    "id": 33,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Uygulamayı Model, View ve Controller olmak üzere üç temel bölüme ayıran mimari desendir.",
+    "ornek": "Bir web uygulamasında verileri Model, ekranı View ve istekleri Controller yönetir."
+  },
+  {
+    "id": 34,
+    "terim": "BaaS",
+    "ingilizce": "Backend as a Service",
+    "hafta": 11,
+    "tanim": "Kimlik doğrulama, veritabanı ve dosya depolama gibi backend hizmetlerini hazır olarak sunan yaklaşımdır.",
+    "ornek": "Firebase kullanarak uygulamam için hazır kimlik doğrulama hizmetinden yararlanabilirim."
+  },
+  {
+    "id": 35,
+    "terim": "Şablon Motoru",
+    "ingilizce": "Template Engine",
+    "hafta": 11,
+    "tanim": "Veriler ile HTML şablonlarını birleştirerek dinamik web sayfaları oluşturan araçtır.",
+    "ornek": "Bir şablon motoruyla veritabanından gelen öğrenci adını HTML sayfasında gösterebilirim."
   }
 ]
