@@ -4,115 +4,161 @@
 
 body {
     font-family: Arial, sans-serif;
-    margin: 20px;
-    background-color: #F5EDE4;
-    color: #4A3028;
-    line-height: 1.6;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #FFF9F6;
+    color: #514247;
+    line-height: 1.65;
 }
 
 header {
-    text-align: center;
-    padding: 30px 20px;
-    background-color: #642D3D;
-    color: #FFFFFF;
-    border-radius: 12px;
-    margin-bottom: 25px;
+    text-align: left;
+    padding: 28px 34px;
+    background-color: #F8E9E9;
+    color: #654653;
+    border: 1px solid #F0DADD;
+    border-radius: 14px;
+    margin-bottom: 20px;
 }
 
 header h1 {
-    margin-top: 0;
+    margin: 0 0 5px;
+    color: #805568;
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 4vw, 36px);
+}
+
+header p {
+    margin: 3px 0;
 }
 
 .arac-cubugu {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 25px;
-    padding: 15px;
+    gap: 9px;
+    margin-bottom: 24px;
+    padding: 16px;
     background-color: #FFFFFF;
-    border-radius: 10px;
+    border: 1px solid #F0E2DF;
+    border-radius: 12px;
+}
+
+.arac-cubugu label {
+    font-weight: 600;
+    color: #765564;
 }
 
 .arac-cubugu input {
-    padding: 10px;
-    flex: 1;
+    padding: 11px 13px;
+    flex: 1 1 220px;
     min-width: 180px;
-    border: 1px solid #A87965;
-    border-radius: 6px;
+    border: 1px solid #E7C9D0;
+    border-radius: 8px;
+    background-color: #FFFCFB;
+    color: #514247;
+    font: inherit;
 }
 
 .arac-cubugu button {
-    padding: 9px 14px;
-    border: none;
-    border-radius: 6px;
-    background-color: #642D3D;
-    color: #FFFFFF;
+    padding: 9px 13px;
+    border: 1px solid #EAD3D8;
+    border-radius: 8px;
+    background-color: #F9EEF0;
+    color: #765064;
+    font: inherit;
     cursor: pointer;
 }
 
 .arac-cubugu button:hover {
-    background-color: #4A3028;
+    background-color: #F1DDE2;
 }
 
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid #A87965;
+    outline: 3px solid #DDAEBB;
     outline-offset: 3px;
 }
 
 .kart-listesi {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+    gap: 16px;
 }
 
 .kart {
-    padding: 18px;
-    border: 1px solid #E0CFC2;
-    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #F0E2DF;
+    border-radius: 12px;
     background-color: #FFFFFF;
-    box-shadow: 0 3px 8px rgba(74, 48, 40, 0.10);
+    box-shadow: 0 2px 7px rgba(112, 75, 88, 0.05);
 }
 
 .kart h2 {
-    color: #642D3D;
-    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #805568;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    line-height: 1.35;
 }
 
 .ingilizce {
     display: block;
+    margin-top: 3px;
+    font-family: Arial, sans-serif;
     font-size: 14px;
     font-weight: normal;
-    color: #8A6658;
+    color: #66515A;
 }
 
 .etiket {
     display: inline-block;
-    padding: 5px 10px;
-    background-color: #E8D8CE;
-    color: #642D3D;
-    border-radius: 5px;
+    padding: 4px 10px;
+    background-color: #F8E9EC;
+    color: #805568;
+    border-radius: 6px;
+    font-size: 13px;
     font-weight: bold;
 }
 
 .ornek {
-    border-top: 1px solid #E8D8CE;
-    padding-top: 10px;
+    border-top: 1px solid #F1E6E3;
+    padding-top: 11px;
+    margin-bottom: 0;
 }
 
 footer {
     text-align: center;
-    margin-top: 30px;
-    padding: 20px;
-    background-color: #4A3028;
-    color: #FFFFFF;
+    margin-top: 26px;
+    padding: 16px;
+    background-color: #F8EDEE;
+    color: #765564;
+    border: 1px solid #F0E2DF;
     border-radius: 10px;
 }
 
-@media (max-width: 400px) {
+@media (max-width: 600px) {
     body {
-        margin: 10px;
+        padding: 12px;
+    }
+
+    header {
+        padding: 22px 18px;
+    }
+
+    .arac-cubugu {
+        align-items: stretch;
+    }
+
+    .arac-cubugu label,
+    .arac-cubugu input {
+        flex-basis: 100%;
+    }
+
+    .arac-cubugu button {
+        flex: 1 1 28%;
     }
 
     .kart-listesi {
