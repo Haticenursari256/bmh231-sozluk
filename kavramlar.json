@@ -278,5 +278,45 @@
     "hafta": 11,
     "tanim": "Veriler ile HTML şablonlarını birleştirerek dinamik web sayfaları oluşturan araçtır.",
     "ornek": "Bir şablon motoruyla veritabanından gelen öğrenci adını HTML sayfasında gösterebilirim."
+  },
+  {
+    "id": 36,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 12,
+    "tanim": "Düzenli şekilde saklanan ve ihtiyaç duyulduğunda erişilebilen veri topluluğudur.",
+    "ornek": "Öğrenci bilgilerini bir veritabanında saklayabilirim."
+  },
+  {
+    "id": 37,
+    "terim": "Tablo",
+    "ingilizce": "Table",
+    "hafta": 12,
+    "tanim": "İlişkisel veritabanında verilerin satır ve sütunlar hâlinde tutulduğu yapıdır.",
+    "ornek": "Öğrenci tablosunda öğrencilerin bilgileri bulunabilir."
+  },
+  {
+    "id": 38,
+    "terim": "Satır (Kayıt)",
+    "ingilizce": "Row (Record)",
+    "hafta": 12,
+    "tanim": "Tabloda bir varlığa ait bilgileri bir arada tutan kayıttır.",
+    "ornek": "Öğrenci tablosundaki bir satır, tek bir öğrencinin bilgilerini içerir."
+  },
+  {
+    "id": 39,
+    "terim": "Sütun",
+    "ingilizce": "Column",
+    "hafta": 12,
+    "tanim": "Tabloda aynı türdeki bilgileri tutan alandır.",
+    "ornek": "Öğrenci tablosundaki ad sütunu öğrencilerin adlarını tutar."
+  },
+  {
+    "id": 40,
+    "terim": "ACID",
+    "ingilizce": "Atomicity, Consistency, Isolation, Durability",
+    "hafta": 12,
+    "tanim": "Veritabanı işlemlerinin güvenilir olmasını sağlayan dört temel özelliğin kısaltmasıdır.",
+    "ornek": "Bir banka transferinde işlemin güvenilir biçimde tamamlanması ACID özellikleriyle ilişkilidir."
   }
 ]
