@@ -75,6 +75,13 @@ header p {
     background-color: #F1DDE2;
 }
 
+.arac-cubugu button.aktif {
+    background-color: #805568;
+    color: #FFFFFF;
+    border-color: #805568;
+    font-weight: bold;
+}
+
 button:focus-visible,
 input:focus-visible {
     outline: 3px solid #DDAEBB;
