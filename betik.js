@@ -64,13 +64,12 @@ function kartlariCiz(liste) {
 
 function kavramlariGoster() {
     const arananKelime = aramaKutusu.value
-        .toLocaleLowerCase("tr")
+               .toLocaleLowerCase("tr").replaceAll("ı", "i")
         .trim();
 
     let filtrelenmisListe = kavramlar.filter(function (kavram) {
-        const terim = kavram.terim.toLocaleLowerCase("tr");
-        const tanim = kavram.tanim.toLocaleLowerCase("tr");
-
+               const terim = kavram.terim.toLocaleLowerCase("tr").replaceAll("ı", "i");
+        const tanim = kavram.tanim.toLocaleLowerCase("tr").replaceAll("ı", "i");
         const aramaUygun =
             terim.includes(arananKelime) ||
             tanim.includes(arananKelime);
